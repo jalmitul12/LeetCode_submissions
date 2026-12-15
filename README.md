@@ -20,4 +20,9 @@
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/jalmitul12/LeetCode_submissions/tree/master/0049-group-anagrams) |
+| [0238-product-of-array-except-self](https://github.com/jalmitul12/LeetCode_submissions/tree/master/0238-product-of-array-except-self) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/jalmitul12/LeetCode_submissions/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
